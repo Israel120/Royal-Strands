@@ -4,7 +4,7 @@
   "description": "",
   
   "scripts": {
-    "start": "parcel main.html",
+    "start": "parcel index.html",
     "build": "parcel build main.html"
   },
   "keywords": [],
